@@ -1,1 +1,2 @@
 This is my first website, created using HTML, CSS, and JavaScript. Through this project, I learned the basics of web development and continue to improve my skills by building new projects and exploring modern technologies. My goal is to expand my knowledge and prepare for admission to an educational institution in the IT field, where I hope to continue my journey toward becoming an IT specialist
+https://yehormisk.github.io/my-first-website/
